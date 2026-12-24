@@ -19,6 +19,7 @@ const interTight = Inter_Tight({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://rtwallpapers-preview.task.dev.br"),
   title: {
     default: "RT Wallpapers · Wallpaper Installation in Houston, TX",
     template: "%s · RT Wallpapers",
