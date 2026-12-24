@@ -1,0 +1,9 @@
+NEXTJS_ENV=development
+# Chave da API do Resend (https://resend.com/api-keys)
+RESEND_API_KEY=
+# Opcional: remetente (o domínio precisa estar verificado no Resend).
+# Sem domínio verificado, use o remetente de teste "onboarding@resend.dev",
+# que só entrega para o e-mail dono da conta Resend.
+QUOTE_FROM=RT Wallpapers <onboarding@resend.dev>
+# Opcional: destino dos pedidos de orçamento
+QUOTE_TO=rt.wallpapers01@gmail.com
